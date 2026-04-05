@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo de Programación Dirigida por Eventos</title>
+</head>
+<body>
+    <h2>Contador de Clics</h2>
+    <p id="display">0</p>
+    <button id="boton">¡Hacé clic acá!</button>
+
+    <script>
+        let cuenta = 0;
+        const boton = document.getElementById("boton");
+        const salida = document.getElementById("display");
+
+        // Acá es donde el programa se queda "escuchando" el evento
+        boton.addEventListener("click", function() {
+            cuenta++;
+            salida.textContent = cuenta;
+        });
+    </script>
+</body>
+</html>
